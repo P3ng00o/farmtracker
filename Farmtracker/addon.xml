@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon>
+    <name>FarmTracker</name>
+    <description>Tracks farmed items, time in zone, and gil per hour with a HUD overlay.</description>
+    <author>You</author>
+    <version>1.0.0</version>
+    <link></link>
+</addon>
